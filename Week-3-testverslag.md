@@ -1,0 +1,7 @@
+# Test verslag “Project body language” - Test 3, 21 April
+Als voorbereiding op mijn derde test had ik eerst een nieuwe feature toegevoegd: "ontdek de emoties". Deze feature bestand uit een uitklapbaar venster waarin voorbeelden staan van alle chatberichten met daarin een tekst van welke emotie het is. Hierdoor kan Eric in het begin makkelijk kijken wat de kleur en het lettertypen van een bericht bekenenen. Het is logisch dat, nadat Eric de website al een tijdje gebruikt, hij uit zijn hoofd weet wat de berichten qua kleur en lettertypen betekenen. In dit geval kan hij het venster dichtklappen waardoor het scherm leger wordt en er meer focus op de chat komt. 
+![a screenshot of the example emotion messages](https://i.ibb.co/3hZsT96/Screenshot-2021-04-22-at-14-16-46.png)
+
+Tijdens het testen merkte ik dat Eric de emotie legenda erg handig vond om de betekenis van berichten te begrijpen. Het feit dat het venster ingeklapt moest worden vond hij ook slim. Ik merkte wel dat hij even moest zoeken naar de knop, hier zal ik een beter ontwerp voor moeten maken. Iets wat Eric wel handig leek was het gebruiken van knoppen om een bericht een emotie te geven. Op deze manier hoeft de gebruiker niet per se de emotie uit te drukken. 
+
+De twee punten waar ik nog aan wil werken voordat ik dit project afrondt is het toevoegen van knoppen om emotie aan een bericht te geven en een beter ontwerp voor de knop van de legenda. 
