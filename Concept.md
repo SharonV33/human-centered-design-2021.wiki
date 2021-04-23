@@ -10,7 +10,7 @@ De kleuren waar ik voor gekozen heb zijn
 - Grijs voor Neutraal
 
 De lettertypes waar ik voor gekozen heb zijn
-- 'nog geen keuze voor' voor blij
+- Comic sans voor blij
 - Astloch cursive voor verdrietig
 - Impact bold voor boos
 - Creepster cursive voor bang
@@ -21,6 +21,6 @@ De lettertypes waar ik voor gekozen heb zijn
 Qua animaties heb ik op het moment nog geen concept
 
 Wat moet ik nog doen
-- [ ] Onderzoek doen naar een goed lettertype voor blij
+- [x] Onderzoek doen naar een goed lettertype voor blij
 - [ ] Animaties bedenken en maken
-- [ ] 'learning mode' maken
+- [x] 'learning mode' maken
