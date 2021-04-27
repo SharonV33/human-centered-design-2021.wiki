@@ -14,3 +14,5 @@ Normaal gesproken wil je de knoppen van een website niet super groot maken omdat
 Eric houd ervan om Dungeons and Dragons te spelen met vrienden, hierom heb ik de chat 'Kerkers en Draken' genoemd. Ook heb ik een achtergrond gebruikt van een Dungeons and Dragons book. Hierdoor is de chat perfect voor een gezellig potje D&D
 
 **Add Nonsense**
+
+Om de chat extra leuk te maken kijk ik of de woorden 'dungeons' of 'dragons' gebruikt worden en voeg ik hierbij een emoji toe van een kasteel en een draak. Dit is niet per se nodig om de chat te laten functioneren maar is wel een leuke toevoeging.
